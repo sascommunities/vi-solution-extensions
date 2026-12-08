@@ -1,0 +1,11 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "paths": {
+      "components": [
+        "./dist/components"
+      ]
+    },
+    "outDir": "./dist/out-tsc"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "name": "svi-migrate-107-to-108-example",
+  "version": "0.0.0",
+  "scripts": {
+    "build": "vite build",
+    "watch": "env-cmd vite build --watch",
+    "create:solution-control": "env-cmd ng g @sassoftware/vi-solution-extension-angular-schematics:wc --project components",
+    "add-mobile": "ng g @sassoftware/vi-solution-extension-angular-schematics:add-mobile",
+    "test": "ng test components --watch=false",
+    "watch:debug": "env-cmd vite build --mode debug --watch"
+  },
+  "private": true,
+  "dependencies": {
+    "@angular/animations": "^22.3.0",
+    "@angular/common": "^22.3.0",
+    "@angular/compiler": "^22.3.0",
+    "@angular/core": "^22.3.0",
+    "@angular/elements": "^22.3.0",
+    "@angular/forms": "^22.3.0",
+    "@angular/platform-browser": "^22.3.0",
+    "@progress/kendo-angular-barcodes": "^24.2.2",
+    "@progress/kendo-angular-common": "^24.2.2",
+    "@progress/kendo-drawing": "^1.25.8",
+    "@progress/kendo-licensing": "^1.10.1",
+    "@progress/kendo-ui": "^2026.1.212",
+    "@sassoftware/mobile-investigator": "^4.4.2",
+    "@sassoftware/vi-api": "1.54.1",
+    "rxjs": "~7.8.0",
+    "tslib": "^2.3.0"
+  },
+  "devDependencies": {
+    "@analogjs/vite-plugin-angular": "^3.0.0",
+    "@angular-devkit/core": "^22.3.0",
+    "@angular/build": "^22.3.0",
+    "@angular/cli": "^22.3.0",
+    "@angular/compiler-cli": "^22.3.0",
+    "@babel/plugin-transform-runtime": "^7.29.7",
+    "@babel/preset-env": "^7.29.14",
+    "@babel/preset-typescript": "^7.29.16",
+    "@babel/runtime": "^7.29.15",
+    "@sassoftware/vi-solution-extension-angular-schematics": "^4.0.0",
+    "@sassoftware/vi-solution-extension-upload": "^0.7.3",
+    "@vitest/coverage-v8": "~5.1.2",
+    "env-cmd": "^10.1.0",
+    "jsdom": "^31.0.1",
+    "ng-packagr": "^22.3.0",
+    "typescript": "~6.0.3",
+    "vite": "~8.3.8",
+    "vitest": "~5.1.2"
+  },
+  "volta": {
+    "node": "22.22.3"
+  },
+  "overrides": {
+    "@sassoftware/vi-solution-extension-upload": {
+      "axios": "^0.35.0"
+    },
+    "picomatch@4.0.2": "^4.0.4"
+  }
+}

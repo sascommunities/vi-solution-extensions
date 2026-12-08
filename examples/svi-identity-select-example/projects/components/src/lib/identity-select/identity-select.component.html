@@ -1,0 +1,21 @@
+@if (childNode(); as node) {
+    <div class="custom-identity-select">
+        <svi-labelled-control
+            [pageModel]="pageModel()"
+            [childNode]="node"
+            [labelClass]="node.typeAttributes.inputWidthCSSClass"
+        >
+            <svi-identity-select
+                [model]="selectedIdentities"
+                (modelChanged)="onModelChanged($event)"
+                [title]="'Select users and groups'"
+                [selfSelectBtn]="node.typeAttributes.selfSelectBtn"
+                [selectionMode]="node.typeAttributes.selectionMode"
+                [ariaLabel]="'Select users and groups'"
+                [readOnly]="inViewMode"
+                [filter]="filterByGroups"
+                [isDisabled]="controlApi().control.state.disabled || inDesignMode"
+            ></svi-identity-select>
+        </svi-labelled-control>
+    </div>
+}

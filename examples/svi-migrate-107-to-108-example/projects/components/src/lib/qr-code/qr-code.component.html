@@ -1,0 +1,18 @@
+<div class="qr-code-container">
+  @if (childNode().typeAttributes.title?.text) {
+    <h2>
+      {{childNode().typeAttributes.title?.text}}
+    </h2>
+  }
+
+  @if (value.length > 0 || inDesignMode) {
+    <kendo-qrcode
+      class="qr-code"
+      [border]="options.border"
+      [background]="options.background"
+      [color]="options.color"
+      [value]="value"
+      >
+    </kendo-qrcode>
+  }
+</div>

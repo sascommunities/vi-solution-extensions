@@ -1,0 +1,19 @@
+:host {
+  display: block;
+}
+
+:host(.admin) {
+  pointer-events: none;
+}
+
+:host(.show-invalid) .control-input {
+  border-color: currentColor;
+}
+
+textarea[rows="1"] {
+  resize: none;
+}
+
+.view-mode-field-value {
+  font-size: 1.5rem;
+}

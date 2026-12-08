@@ -22,6 +22,10 @@ See the documentation and examples provided here for help with these tools.
 
 ## Prerequisites
 
+The Angular examples use Node.js 22.22.3 (pinned with Volta). You can also use a later 22.x release, Node.js 24.15.0 or later in the 24.x series, or Node.js 26 and above.
+
+If you copy an Angular example out of this repository, copy [tsconfig.base.json](./examples/tsconfig.base.json) into the parent directory of the example folder as well.
+
 ### Desktop Solution Extensions
 
 You must have access to a deployment of SAS Visual Investigator 10.8 or later to use the documented tools.
