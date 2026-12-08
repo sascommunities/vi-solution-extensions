@@ -57,7 +57,9 @@ npm run watch:mobile
 
 # Missing Debug Scripts
 
-If the current workspace was scaffolded out using an older version of the tooling packages the required scripts to upload sourcemaps as part of the bundle may be missing. In this case make sure all tooling packages match the versions listed previously and add the following commands to the workspace's package.json under scripts:
+The Angular 22 Vite examples in this repository include the desktop debug script. Examples with mobile watch scripts also include the mobile debug script.
+
+Older Webpack workspaces might be missing these scripts. Check the package versions above and add the following commands to the workspace's package.json under scripts:
 
 #### Desktop
 

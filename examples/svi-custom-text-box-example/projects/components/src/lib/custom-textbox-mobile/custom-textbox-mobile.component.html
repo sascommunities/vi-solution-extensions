@@ -1,0 +1,21 @@
+<smi-control-label></smi-control-label>
+@if (inView) {
+  <div class="view-mode-field-value">
+    {{ fieldValue || "-" }}
+  </div>
+} @else {
+  <textarea
+    #textarea
+    class="control-input"
+    (input)="onInput($event.target)"
+    [value]="fieldValue"
+    [attr.rows]="rows"
+    [attr.aria-multiline]="isMultiLine"
+    (paste)="handlePaste($event)"
+    (keydown.enter)="handleEnter($event)"
+    [id]="uuid"
+    [required]="state.required"
+    [readOnly]="state.readOnly"
+    [disabled]="state.disabled"
+  ></textarea>
+}

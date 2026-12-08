@@ -1,0 +1,31 @@
+<label
+  [for]="childNode.attrs.id"
+  [ngClass]="{
+    required: controlApi().control.state.required,
+    'sas-form-label': !inMobile
+  }"
+  >
+  {{ labelText }}
+</label>
+
+@if (inView) {
+  @if (inMobile) {
+    <div class="mobile-field-value">
+      {{ fieldValue === undefined || fieldValue === null ? "-" : fieldValue }}
+    </div>
+  } @else {
+    {{ fieldValue === undefined || fieldValue === null ? "" : fieldValue }}
+  }
+} @else {
+  <input
+    type="text"
+    [class]="inputClasses"
+    [id]="childNode.attrs.id"
+    [(ngModel)]="fieldValue"
+    [disabled]="inDesignMode"
+    [style.pointerEvents]="inDesignMode ? 'none' : ''"
+    [readOnly]="
+      controlApi().control.state.readOnly || !controlApi().control.state.allowInput
+    "
+    />
+}
